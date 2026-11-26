@@ -1,0 +1,8 @@
+:root{--bg:#FFF8EE;--ink:#2B2620;--soft:#6F6559;--moss:#3E7B4A;--line:#EADFCF}
+@media (prefers-color-scheme:dark){:root{--bg:#1F1C19;--ink:#F1EAE0;--soft:#A89C8E;--moss:#7CC08B;--line:#3A342D}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+header{background:linear-gradient(180deg,#6FA992,#BFDDB8);color:#1F3A2B;padding:40px max(20px,env(safe-area-inset-left)) 28px}
+header h1{margin:0;font-size:30px}header p{margin:6px 0 0}
+main{max-width:680px;margin:0 auto;padding:24px max(20px,env(safe-area-inset-left)) 48px}
+h2{font-size:19px;margin:28px 0 6px;color:var(--moss)}a{color:var(--moss)}
+.muted{color:var(--soft);font-size:14px}hr{border:0;border-top:1px solid var(--line);margin:28px 0}
